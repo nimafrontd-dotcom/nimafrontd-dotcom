@@ -10,6 +10,11 @@
 - **Tools & Platforms:** Git, GitHub,
 - **Additional:** REST APIs, Responsive Design, Performance Optimization
 
+ ### Projects
+- clothing-store-react (React) – ##[🔗 Live Demo](https://nimafrontd-dotcom.github.io/clothing-store-react/)
+- admin-dashboard (HTML CSS JS) – ##[🔗 Live Demo](https://nimafrontd-dotcom.github.io/admin-dashboard/)
+- cafe-website (HTML CSS JS) – ##[🔗 Live Demo](https://nimafrontd-dotcom.github.io/cafe-website/)
+
 🌱 **Currently:** Building freelance-ready projects and expanding my full-stack knowledge.
 
 ⚡ **Fun Fact:** I believe clean code and great coffee make the perfect development session!
